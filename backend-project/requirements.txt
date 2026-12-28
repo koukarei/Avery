@@ -16,6 +16,7 @@ celery==5.5.3
 certifi==2025.6.15
 cffi==1.17.1
 charset-normalizer==3.4.2
+click
 click-didyoumean==0.3.1
 click-plugins==1.1.1.2
 click-repl==0.3.0
@@ -47,6 +48,7 @@ google-genai==1.49.0
 greenlet==3.2.3
 gunicorn==23.0.0
 h11==0.16.0
+hf-xet
 httpcore==1.0.9
 httplib2==0.22.0
 httptools==0.6.4
@@ -64,7 +66,7 @@ jsonpatch==1.33
 jsonpointer==3.0.0
 jsonschema==4.24.0
 jsonschema-specifications==2025.4.1
-kernels==0.19.1
+kernels
 kiwisolver==1.4.8
 kombu==5.5.4
 langchain==0.3.26
@@ -167,7 +169,7 @@ sympy==1.14.0
 tenacity==8.5.0
 thinc==8.3.6
 tifffile==2025.5.10
-tokenizers==0.23.1
+tokenizers
 toml==0.10.2
 tomli==2.2.1
 torch==2.7.1

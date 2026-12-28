@@ -9,11 +9,13 @@ RUN pip install --upgrade pip
 RUN pip install -r requirements.txt
 RUN pip install --upgrade stanza torch transformers
 
-# Install OpenJDK-11
+# Install OpenJDK-21 and Ant
 RUN apt-get update && \
-    apt-get install -y openjdk-11-jdk && \
-    apt-get install -y ant && \
-    apt-get clean
+    apt-get install -y --no-install-recommends \
+        openjdk-21-jdk \
+        ant && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
     
 # Download Spacy English model
 RUN python -m spacy download en_core_web_sm
